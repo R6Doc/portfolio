@@ -248,7 +248,9 @@ export default function Stage() {
         node.style.opacity = String(show);
         if (!show) return;
         spot.copy(at).applyMatrix4(points.matrixWorld).project(camera);
-        node.style.transform = `translate(${((spot.x + 1) / 2) * innerWidth}px, ${((1 - spot.y) / 2) * innerHeight}px)`;
+        // 30px covers the label's own offset plus a margin, so it never leaves the screen.
+        const x = Math.min(((spot.x + 1) / 2) * innerWidth, innerWidth - node.offsetWidth - 30);
+        node.style.transform = `translate(${x}px, ${((1 - spot.y) / 2) * innerHeight}px)`;
       }));
     };
     const onVisibility = () => {
