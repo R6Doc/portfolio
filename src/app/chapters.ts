@@ -72,7 +72,7 @@ export const chapters: Chapter[] = [
     id: "aria", shape: "prompt", accent: AI, side: 1,
     labels: [
       { at: [0.25, -1.1, 0.4], text: "waiting for input" },
-      { at: [1.5, 0, 2.1], text: "context, 96k tokens" },
+      { at: [-0.4, 0, 2.6], text: "context, 96k tokens" },
     ],
   },
   { id: "more", shape: "drift", accent: CLOUD, side: 0 },
