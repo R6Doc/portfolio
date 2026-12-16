@@ -44,6 +44,7 @@ export type CaseStudy = {
   impact: string[];
   stack: string[];
   link?: { label: string; href: string };
+  samples?: { src: string; alt: string; width: number; height: number }[];
 };
 
 export const caseStudies: CaseStudy[] = [
@@ -68,6 +69,11 @@ export const caseStudies: CaseStudy[] = [
       "Non-technical staff use it from a phone or iPad — no terminal.",
     ],
     stack: ["Node.js", "Claude Code", "MCP", "Figma API", "Canva", "Illustrator COM", "Python", "Tailscale"],
+    samples: [
+      { src: "/work/nfl-gameday-story.webp", alt: "NFL game-day story: a running player in an orange jersey over tall blue NFL GAMEDAY lettering, with the teams, time and date", width: 1080, height: 1920 },
+      { src: "/work/college-football-story.webp", alt: "College football story: three players in dark blue light behind two match-ups with kickoff times", width: 1080, height: 1920 },
+      { src: "/work/private-event-post.webp", alt: "Holiday post: a decorated wreath beside the words Closing at 4 PM for a private event", width: 1080, height: 1350 },
+    ],
   },
   {
     slug: "ordering-app",

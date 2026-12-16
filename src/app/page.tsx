@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { CSSProperties, ReactNode } from "react";
 import { chapters } from "./chapters";
 import { caseStudies, experience, moreWork, profile, skills } from "./data";
@@ -65,6 +66,16 @@ export default function Home() {
                 <p className="stack">{c.stack.join(", ")}</p>
                 {c.link && <a href={c.link.href} className="button mt-6" {...external}>Visit {c.link.label}</a>}
               </article>
+              {c.samples && (
+                <figure className="samples">
+                  <figcaption>Made with {c.title}. Client branding removed.</figcaption>
+                  <div>
+                    {c.samples.map((s) => (
+                      <Image key={s.src} {...s} alt={s.alt} unoptimized style={{ flexGrow: s.width / s.height }} />
+                    ))}
+                  </div>
+                </figure>
+              )}
             </Section>
           );
         })}

@@ -85,6 +85,14 @@ main { position: relative; z-index: 1; }
 .project-copy .title { margin-top: 0.75rem; }
 .project-copy { width: min(100%, 35rem); }
 
+/* Samples share one height: each image grows in proportion to its aspect ratio. */
+.project:has(.samples) { flex-direction: column; align-items: flex-start; }
+.samples { width: min(100%, 68rem); margin: 45svh auto 0; }
+.samples figcaption { margin-bottom: 1rem; color: var(--muted); }
+.samples div { display: flex; flex-wrap: wrap; gap: clamp(0.75rem, 1.5vw, 1.25rem); }
+.samples img { flex-basis: 0; min-width: 0; width: 0; height: auto; align-self: flex-start; border-radius: 3px; }
+@media (max-width: 640px) { .samples img:last-child { flex-basis: 100%; } }
+
 details summary {
   width: fit-content;
   cursor: pointer;
