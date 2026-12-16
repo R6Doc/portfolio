@@ -87,11 +87,18 @@ main { position: relative; z-index: 1; }
 
 /* Samples share one height: each image grows in proportion to its aspect ratio. */
 .project:has(.samples) { flex-direction: column; align-items: flex-start; }
-.samples { width: min(100%, 68rem); margin: 45svh auto 0; }
+/* The full-width backing keeps the 3D stage from showing between the images. */
+.samples { width: min(100%, 80rem); margin: 45svh auto 0; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(-4rem -100vmax); }
 .samples figcaption { margin-bottom: 1rem; color: var(--muted); }
 .samples div { display: flex; flex-wrap: wrap; gap: clamp(0.75rem, 1.5vw, 1.25rem); }
 .samples img { flex-basis: 0; min-width: 0; width: 0; height: auto; align-self: flex-start; border-radius: 3px; }
-@media (max-width: 640px) { .samples img:last-child { flex-basis: 100%; } }
+/* Two rows on phones; the second pairs a 9:16 story with a 4:5 post at equal height. */
+@media (max-width: 640px) {
+  .samples div { display: grid; grid-template-columns: repeat(2, 1fr); }
+  .samples img { width: 100%; }
+  .samples img:nth-child(3) { width: 82.5%; }
+  .samples img:nth-child(4) { width: 117.5%; max-width: none; justify-self: end; }
+}
 
 details summary {
   width: fit-content;

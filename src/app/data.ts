@@ -72,6 +72,7 @@ export const caseStudies: CaseStudy[] = [
     samples: [
       { src: "/work/nfl-gameday-story.webp", alt: "NFL game-day story: a running player in an orange jersey over tall blue NFL GAMEDAY lettering, with the teams, time and date", width: 1080, height: 1920 },
       { src: "/work/college-football-story.webp", alt: "College football story: three players in dark blue light behind two match-ups with kickoff times", width: 1080, height: 1920 },
+      { src: "/work/nba-tipoff-story.webp", alt: "NBA story: two players reaching for the ball above two match-ups with tip-off times and the date", width: 1080, height: 1920 },
       { src: "/work/private-event-post.webp", alt: "Holiday post: a decorated wreath beside the words Closing at 4 PM for a private event", width: 1080, height: 1350 },
     ],
   },
