@@ -263,5 +263,6 @@ export const skills = [
   { group: "AI & Automation", items: ["LLM agents", "MCP", "Claude Code / API", "Multi-agent workflows", "llama.cpp", "ComfyUI", "Whisper", "Playwright"] },
   { group: "Backend", items: ["Node.js", "TypeScript", "Python", "GraphQL", "PostgreSQL", "Supabase", "Prisma", "FastAPI", "Flask", "Go"] },
   { group: "Frontend & Mobile", items: ["React", "Next.js", "React Native", "Expo", "SwiftUI", "Tailwind", "Shopify / Liquid"] },
-  { group: "Integrations", items: ["Toast POS", "Stripe", "Shopify Admin API", "Sage Intacct", "PeopleVine", "Auth0", "Trello", "Klaviyo", "Figma Plugin API"] },
+  { group: "Integrations", items: ["Toast POS", "Stripe", "Shopify Admin API", "Sage Intacct", "PeopleVine", "Auth0", "Trello", "Klaviyo"] },
+  { group: "Creative tools", items: ["Figma plugins", "Adobe Illustrator scripting (ExtendScript)", "After Effects batch rendering", "Canva", "AI image generation"] },
 ];
