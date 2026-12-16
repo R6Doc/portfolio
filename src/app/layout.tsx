@@ -11,6 +11,8 @@ export const metadata: Metadata = {
   title: "Michael Galindez — Senior Software Engineer | AI Automation & Cloud Systems",
   description:
     "Michael Galindez is a senior software engineer in Medellín, Colombia, building cloud pipelines, integrations and AI agents for US companies.",
+  openGraph: { type: "website", url: "/", siteName: "Michael Galindez", locale: "en_US" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({

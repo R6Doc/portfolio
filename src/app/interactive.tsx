@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-/** Letters widen and thicken as the pointer passes, using the font's width axis. */
+/** Letters thicken as the pointer passes, using the font's weight axis. */
 export function KineticName({ lines }: { lines: string[] }) {
   const ref = useRef<HTMLHeadingElement>(null);
 
@@ -24,7 +24,7 @@ export function KineticName({ lines }: { lines: string[] }) {
         const hover = Math.exp(-((d / (b.height * 1.1)) ** 2));
         const intro = Math.exp(-((t * 9 - 3 - i) ** 2) / 5);
         level[i] += (Math.max(hover, intro) - level[i]) * 0.14;
-        l.style.fontVariationSettings = `"wdth" ${(75 + level[i] * 37).toFixed(1)}, "wght" ${(500 + level[i] * 300).toFixed(0)}`;
+        l.style.fontWeight = (560 + level[i] * 340).toFixed(0);
       });
     };
     addEventListener("pointermove", move);

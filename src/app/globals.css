@@ -61,13 +61,14 @@ main { position: relative; z-index: 1; }
 @media (max-width: 480px) { .site-header .wide-only { display: none; } }
 .site-header a:hover { color: var(--stage-accent); text-decoration: underline; text-underline-offset: 0.3em; }
 
-.name, .title, .mail, .word-input, .group-title, .rows h3, .rows h4 { font-family: var(--font-display), sans-serif; }
+.title, .mail, .word-input, .group-title, .rows h3, .rows h4 { font-family: var(--font-display), sans-serif; }
 
 .name {
-  font-size: clamp(3rem, min(13vw, 24svh), 12rem);
-  line-height: 1;
-  letter-spacing: -0.06em;
-  font-variation-settings: "wdth" 75, "wght" 500;
+  font-size: clamp(3.5rem, min(19vw, 25svh), 13rem);
+  font-weight: 560;
+  line-height: 0.95;
+  letter-spacing: -0.055em;
+  margin-left: -0.05em;
 }
 .name [data-letter] { display: inline-block; }
 
